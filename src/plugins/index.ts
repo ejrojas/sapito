@@ -28,8 +28,8 @@ export const registerPlugins = async (app: FastifyInstance) => {
   await app.register(swagger, {
     openapi: {
       info: {
-        title: "Fastify Boilerplate API",
-        description: "Reusable REST API boilerplate with Fastify + Prisma",
+        title: "SAPITO API",
+        description: "Simple API Toolkit Orchestrator - reusable Fastify + Prisma REST API starter",
         version: "1.0.0"
       },
       tags: [

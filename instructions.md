@@ -1,10 +1,11 @@
-# AI Agent Project Instructions
+# SAPITO Agent Instructions
 
 This file is the operational guide for any AI agent working in this repository.
 
 ## 1) Project Overview
 
-- Project type: reusable REST API boilerplate
+- Project name: SAPITO (Simple API Toolkit Orchestrator)
+- Project type: reusable REST API starter template
 - Runtime: Node.js + TypeScript
 - Framework: Fastify
 - Database: selectable connector (`postgresql` or `mysql`)

@@ -1,6 +1,6 @@
-# Fastify REST API Boilerplate
+# SAPITO (Simple API Toolkit Orchestrator)
 
-Reusable REST API starter built with Node.js, TypeScript, Fastify, Prisma, and selectable SQL connectors (PostgreSQL or MySQL).
+SAPITO is a reusable REST API starter built with Node.js, TypeScript, Fastify, Prisma, and selectable SQL connectors (PostgreSQL or MySQL).
 
 ## Included Features
 

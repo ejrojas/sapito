@@ -1,7 +1,7 @@
 {
   "name": "sapito",
   "version": "1.0.0",
-  "description": "Reusable Fastify REST API boilerplate with Prisma",
+  "description": "SAPITO (Simple API Toolkit Orchestrator) reusable Fastify REST API starter with Prisma",
   "main": "dist/server.js",
   "scripts": {
     "dev": "tsx watch src/server.ts",
