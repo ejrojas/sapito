@@ -1,0 +1,45 @@
+{
+  "name": "sapito",
+  "version": "1.0.0",
+  "description": "Reusable Fastify REST API boilerplate with Prisma",
+  "main": "dist/server.js",
+  "scripts": {
+    "dev": "tsx watch src/server.ts",
+    "env:prepare": "node scripts/ensure-jwt-secret.js",
+    "build": "npm run env:prepare && tsc -p tsconfig.json",
+    "start": "node dist/server.js",
+    "lint": "eslint . --ext .ts",
+    "prisma:prepare": "node scripts/select-prisma-schema.js",
+    "prisma:generate": "npm run prisma:prepare && prisma generate",
+    "prisma:migrate": "npm run prisma:prepare && prisma migrate dev",
+    "prisma:migrate:deploy": "npm run prisma:prepare && prisma migrate deploy",
+    "prisma:studio": "npm run prisma:prepare && prisma studio"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/bcrypt": "^6.0.0",
+    "@types/node": "^25.3.3",
+    "@typescript-eslint/eslint-plugin": "^8.56.1",
+    "@typescript-eslint/parser": "^8.56.1",
+    "eslint": "^9.39.3",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "@fastify/jwt": "^10.0.0",
+    "@fastify/rate-limit": "^10.3.0",
+    "@fastify/sensible": "^6.0.4",
+    "@fastify/swagger": "^9.7.0",
+    "@fastify/swagger-ui": "^5.2.5",
+    "@prisma/client": "^6.19.2",
+    "bcrypt": "^6.0.0",
+    "dotenv": "^17.3.1",
+    "fastify": "^5.8.1",
+    "fastify-type-provider-zod": "^6.1.0",
+    "pino-pretty": "^13.1.3",
+    "prisma": "^6.19.2",
+    "zod": "^4.3.6"
+  }
+}
